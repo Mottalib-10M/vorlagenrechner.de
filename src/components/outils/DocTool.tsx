@@ -91,6 +91,14 @@ export default function DocTool({ docId, lang, refDay, id, methodHref, preset, r
       ))}
     </>
   );
+  // Sans document (calcul de délai seul) le formulaire est court : base légale, mention et lien de méthode passent sous les champs (grand vide de 320 px à côté du résultat, 2026-11-30).
+  const mentions = (
+    <>
+      {refs.length > 0 && <p className="mt-2 text-xs text-navy-500">{T(lang, 'Grundlage', 'Legal basis')}: {refs.join('; ')}</p>}
+      <Note>{T(lang, 'Vorlage wie aus einem Formularhandbuch: keine Prüfung Ihres Einzelfalls, keine Rechtsberatung. Eingaben bleiben in Ihrem Browser.', 'A standard template, like a book of legal forms: no review of your individual case and no legal advice. What you type stays in your browser.')}</Note>
+      <MethodLink href={methodHref} lang={lang} />
+    </>
+  );
   const result = (
     <>
       <MentionExemple lang={lang} touched={touched} suppose={exemple[lang]} modifiables={spec.fields.length} />
@@ -98,10 +106,8 @@ export default function DocTool({ docId, lang, refDay, id, methodHref, preset, r
       {r.alert && <p className="mt-3 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900">{r.alert}</p>}
       {r.rows && <Rows rows={r.rows} />}
       {r.hinweis && <p className="mt-3 text-sm text-navy-700">{r.hinweis}</p>}
-      {refs.length > 0 && <p className="mt-2 text-xs text-navy-500">{T(lang, 'Grundlage', 'Legal basis')}: {refs.join('; ')}</p>}
       {doc && <p className="mt-4 text-sm"><a href={`#${id}-dokument`} className="font-medium text-accent-700 underline">{T(lang, 'Zum fertigen Dokument', 'Go to the finished document')}</a></p>}
-      <Note>{T(lang, 'Vorlage wie aus einem Formularhandbuch: keine Prüfung Ihres Einzelfalls, keine Rechtsberatung. Eingaben bleiben in Ihrem Browser.', 'A standard template, like a book of legal forms: no review of your individual case and no legal advice. What you type stays in your browser.')}</Note>
-      <MethodLink href={methodHref} lang={lang} />
+      {doc && mentions}
     </>
   );
   const clamp = resume ? (
@@ -136,5 +142,5 @@ export default function DocTool({ docId, lang, refDay, id, methodHref, preset, r
       </div>
     </div></>
   ) : undefined;
-  return <Shell id={id} form={form} result={result} after={after} />;
+  return <Shell id={id} form={form} result={result} after={after} aside={doc ? undefined : mentions} />;
 }

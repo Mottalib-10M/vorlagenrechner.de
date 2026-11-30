@@ -10,7 +10,8 @@ export const eur = (x: number, l: L, d = 0) => formatMoney(x, d, l);
 /** Le chiffre clé du résultat, remonté par <Head> pour la barre collante du téléphone. */
 const KeyFigure = createContext<((k: { label: string; value: string }) => void) | null>(null);
 
-export function Shell({ form, result, id, after }: { form: ReactNode; result: ReactNode; id: string; after?: ReactNode }) {
+// aside : mentions posées sous les champs sur ordinateur (après le résultat au téléphone), quand le formulaire est plus court que le résultat.
+export function Shell({ form, result, id, after, aside }: { form: ReactNode; result: ReactNode; id: string; after?: ReactNode; aside?: ReactNode }) {
   // Téléphone : tant que la carte du résultat est sous l'écran, une barre en tête du calculateur montre le chiffre
   // clé (RECETTE §5, 2026-10-11). Rendue côté client seulement : aucun texte en double dans le HTML.
   const card = useRef<HTMLDivElement>(null);
@@ -35,9 +36,10 @@ export function Shell({ form, result, id, after }: { form: ReactNode; result: Re
         <span className="min-w-0 text-sm font-medium text-navy-700">{key?.label}</span>
         <span className="tabular-nums shrink-0 whitespace-nowrap text-base font-bold text-navy-900">{key?.value}</span>
       </button>
-      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-start lg:gap-6">
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-6">
         <form onSubmit={(e) => e.preventDefault()} className="space-y-5">{form}</form>
-        <div ref={card} aria-live="polite" data-resultat className="mt-6 rounded-xl border border-accent-200 bg-accent-50/60 p-4 sm:p-5 lg:sticky lg:top-20 lg:mt-0"><KeyFigure.Provider value={setKey}>{result}</KeyFigure.Provider></div>
+        <div ref={card} aria-live="polite" data-resultat className="mt-6 rounded-xl border border-accent-200 bg-accent-50/60 p-4 sm:p-5 lg:sticky lg:top-20 lg:mt-0 lg:row-span-2"><KeyFigure.Provider value={setKey}>{result}</KeyFigure.Provider></div>
+        {aside && <div className="mt-4 lg:mt-0">{aside}</div>}
       </div>
       {after}
     </div>

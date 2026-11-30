@@ -16,8 +16,8 @@ const description = T(
 const mail = `mailto:${CONTACT_EMAIL}`;
 ---
 <PageLayout title={`${crumb} – ${name}`} description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: crumb, description, path: route('contact', lang), lang })]} breadcrumbs={[{ label: crumb }]} showAuthor={false}>
+  <h1 slot="bandeau" class="text-3xl font-bold md:text-4xl">{crumb}</h1>
   <div class="prose prose-slate max-w-none">
-    <h1>{crumb}</h1>
     {lang === 'de' && <>
       <p>Eine Adresse, regelmäßig gelesen: <a href={mail}>{CONTACT_EMAIL}</a>. Kein Telefon, kein Rückruf, kein Verkauf.</p>
       <h2>Einen Fehler melden</h2><p>Nennen Sie die Vorlage, Ihre Eingaben und das Ergebnis, das Sie erwartet hätten, möglichst mit der Vorschrift. Ein bestätigter Fehler wird korrigiert und als Test aufgenommen, wie es die <a href={route('editorial', lang)}>redaktionellen Grundsätze</a> beschreiben.</p>

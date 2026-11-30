@@ -17,7 +17,7 @@ const description = T(
 const crumb = T('Fristenrechner einbinden', 'Embed the calculator');
 ---
 <PageLayout title={title} description={description} lang={lang} noindex={true} jsonLd={[breadcrumbSchema([{ name: T('Startseite', 'Home'), path: route('home', lang) }, { name: crumb, path: route('widget', lang) }])]} breadcrumbs={[{ label: crumb }]} showAuthor={false}>
-  <header class="mb-6">
+  <header slot="bandeau">
     <h1 class="text-3xl font-bold text-navy-900 md:text-4xl">{crumb}</h1>
     <p class="mt-3 text-lg text-navy-700">{T('Ein Code zum Kopieren, ohne Anmeldung und ohne Kosten. Betriebsräte, Beratungsstellen und Redaktionen bauen ihn in einer Minute ein.', 'One code to copy, no sign-up and no fee. Works councils, advice centres and newsrooms set it up in a minute.')}</p>
   </header>

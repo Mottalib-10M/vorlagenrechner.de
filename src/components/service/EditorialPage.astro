@@ -14,9 +14,9 @@ const description = T(
 const mail = `mailto:${CONTACT_EMAIL}`;
 ---
 <PageLayout title={`${crumb} – ${name}`} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: crumb }]} showAuthor={false}>
+  <h1 slot="bandeau" class="text-3xl font-bold md:text-4xl">{lang === 'de' ? 'Redaktionelle Grundsätze und Korrekturen' : 'Editorial and corrections policy'}</h1>
   <div class="prose prose-slate max-w-none">
     {lang === 'de' && <>
-      <h1>Redaktionelle Grundsätze und Korrekturen</h1>
       <p>Ein Tag zu spät, und eine Kündigung wirkt einen Monat später. Eine Frist nach altem Recht, und ein Vertrag läuft ein Jahr weiter. Hier steht, wie wir solche Fehler vermeiden.</p>
       <h2>Verantwortung</h2><p>{AUTHOR_NAME} steht für jede Frist, jeden Betrag und jeden Satz der Vorlagen ein. Eine Abweichung melden Sie an <a href={mail}>{CONTACT_EMAIL}</a>; wir prüfen sie am Gesetzestext.</p>
       <h2>Nur amtliche Quellen</h2><p>Regeln kommen aus dem Gesetzestext, der Basiszinssatz von der Bundesbank, Auslegungsfragen aus Urteilen des Bundesgerichtshofs. Nichts wird von einem Anbieter oder einer anderen Vorlagenseite übernommen.</p>
@@ -26,7 +26,6 @@ const mail = `mailto:${CONTACT_EMAIL}`;
       <h2>Unabhängigkeit</h2><p>Keine geschäftliche Verbindung zu einem Vermieter, Arbeitgeber, Anbieter oder einer Kanzlei. Eine solche Verbindung würde im Text genannt.</p>
     </>}
     {lang === 'en' && <>
-      <h1>Editorial and corrections policy</h1>
       <p>One day late, and a cancellation takes effect a month later. A period under the old rules, and a contract runs for another year. Here is how we avoid such mistakes.</p>
       <h2>Responsibility</h2><p>{AUTHOR_NAME} answers for every period, amount and sentence in the templates. Report a discrepancy to <a href={mail}>{CONTACT_EMAIL}</a>; we check it against the statute.</p>
       <h2>Official sources only</h2><p>Rules come from the statute text, the base rate from the Bundesbank, points of interpretation from rulings of the Federal Court of Justice. Nothing is copied from a provider or another template site.</p>
