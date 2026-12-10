@@ -11,7 +11,8 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+/** Date du dernier vrai changement, tirée de git par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"de": "Unabhängiger Herausgeber kostenloser Vertrags- und Kündigungsvorlagen zum Ausfüllen im Browser, mit Fristenrechner nach dem BGB", "en": "Independent publisher of free German contract and termination templates you fill in in your browser, with a notice-period calculator based on the German Civil Code"};
 export const AUTHOR_DESC: Record<string, string> = {"de": "Radif Partners ist ein unabhängiger Herausgeber. Für den Vorlagenrechner liest es die einschlägigen Paragrafen des Bürgerlichen Gesetzbuchs auf gesetze-im-internet.de (§§ 126, 193, 309, 535 bis 580a, 622, 623, 516, 433, 286 und 167) und rechnet jede Kündigungsfrist im Browser nach diesen Regeln. Die Vorlagen sind standardisierte Textbausteine wie in einem Formularhandbuch: keine Prüfung Ihres Einzelfalls, keine Rechtsberatung. Radif Partners ist keine Kanzlei.", "en": "Radif Partners is an independent publisher. For the Vorlagenrechner it reads the relevant sections of the German Civil Code (BGB) on gesetze-im-internet.de (sections 126, 193, 309, 535 to 580a, 622, 623, 516, 433, 286 and 167) and computes every notice period in the browser from those rules. The templates are standard text blocks, like a book of legal forms: no review of your individual case and no legal advice. Radif Partners is not a law firm."};

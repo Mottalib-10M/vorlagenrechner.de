@@ -1,0 +1,26 @@
+[
+ {
+  "page": "/de/mahnung-vorlage/",
+  "chiffre": "Basiszinssatz ab 1. Januar 2027",
+  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
+  "relireLe": "2027-01-02"
+ },
+ {
+  "page": "/en/payment-reminder-letter/",
+  "chiffre": "Basiszinssatz ab 1. Januar 2027",
+  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
+  "relireLe": "2027-01-02"
+ },
+ {
+  "page": "/de/",
+  "chiffre": "Basiszinssatz ab 1. Januar 2027",
+  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
+  "relireLe": "2027-01-02"
+ },
+ {
+  "page": "/en/",
+  "chiffre": "Basiszinssatz ab 1. Januar 2027",
+  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
+  "relireLe": "2027-01-02"
+ }
+]
