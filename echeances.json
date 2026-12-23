@@ -1,26 +1,8 @@
 [
  {
   "page": "/de/mahnung-vorlage/",
-  "chiffre": "Basiszinssatz ab 1. Januar 2027",
+  "chiffre": "Basiszinssatz ab 1. Juli 2027 (celui du 1er janvier 2027, 2,02 %, saisi le 2026-12-23) : ajouter la ligne au barème de params-2026.json et une phrase sur les pages Mahnung et accueil DE/EN",
   "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
-  "relireLe": "2027-01-02"
- },
- {
-  "page": "/en/payment-reminder-letter/",
-  "chiffre": "Basiszinssatz ab 1. Januar 2027",
-  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
-  "relireLe": "2027-01-02"
- },
- {
-  "page": "/de/",
-  "chiffre": "Basiszinssatz ab 1. Januar 2027",
-  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
-  "relireLe": "2027-01-02"
- },
- {
-  "page": "/en/",
-  "chiffre": "Basiszinssatz ab 1. Januar 2027",
-  "source": "Deutsche Bundesbank, https://www.bundesbank.de/de/bundesbank/organisation/agb-und-regelungen/basiszinssatz-607820",
-  "relireLe": "2027-01-02"
+  "relireLe": "2027-07-01"
  }
 ]
